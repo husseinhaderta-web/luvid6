@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>Luna Video Ad</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌙 Luna Video Ad</h1>
+  </header>
+
+  <main>
+    <!-- تسجيل / دخول -->
+    <section id="authSection">
+      <h2>تسجيل الدخول / إنشاء حساب</h2>
+      <input type="text" id="phone" placeholder="رقم الهاتف">
+      <input type="password" id="password" placeholder="كلمة المرور">
+      <br>
+      <button id="registerBtn">تسجيل جديد</button>
+      <button id="loginBtn">تسجيل الدخول</button>
+      <p id="authMessage"></p>
+    </section>
+
+    <!-- المنصة بعد تسجيل الدخول -->
+    <section id="platformSection" style="display:none;">
+      <!-- Dashboard -->
+      <section class="dashboard">
+        <div class="card" onclick="toggleSection('depositSection')">إيداع</div>
+        <div class="card" onclick="toggleSection('withdrawSection')">سحب</div>
+        <div class="card" onclick="showVIP()">المستويات</div>
+        <div class="card" onclick="loadProfile()">الملف الشخصي</div>
+        <div class="card" onclick="spinWheel()">عجلة الحظ</div>
+        <div class="card" onclick="showCompany()">معلومات الشركة</div>
+      </section>
+
+      <!-- الرصيد -->
+      <section class="balance">
+        <h2>الرصيد: <span id="balance">0</span> USDT</h2>
+      </section>
+
+      <!-- الإيداع -->
+      <section id="depositSection" class="hidden">
+        <h2>إيداع</h2>
+        <input type="number" id="depositAmount" placeholder="المبلغ (USDT)">
+        <button onclick="deposit()">إيداع الآن</button>
+        <p id="depositMsg"></p>
+      </section>
+
+      <!-- السحب -->
+      <section id="withdrawSection" class="hidden">
+        <h2>سحب</h2>
+        <input type="number" id="withdrawAmount" placeholder="المبلغ (USDT)">
+        <button onclick="withdraw()">سحب الآن</button>
+        <p id="withdrawMsg"></p>
+      </section>
+
+      <!-- المستويات VIP -->
+      <section id="vipSection" class="hidden">
+        <h2>المستويات VIP</h2>
+        <div id="vipLevels"></div>
+        <p id="vipMsg"></p>
+      </section>
+
+      <!-- المهام اليومية -->
+      <section id="tasksSection" class="hidden">
+        <h2>المهام اليومية</h2>
+        <button id="startTaskBtn" onclick="startTask()">ابدأ مشاهدة الإعلان</button>
+        <p id="taskTimer"></p>
+        <p id="taskMsg"></p>
+      </section>
+
+      <!-- الملف الشخصي -->
+      <section id="profileSection" class="hidden">
+        <h2>الملف الشخصي</h2>
+        <form id="profileForm" onsubmit="saveProfile(event)">
+          <label>الاسم:</label>
+          <input type="text" id="profileName" placeholder="اسمك"><br>
+
+          <label>رقم الهاتف:</label>
+          <input type="text" id="profilePhone" disabled><br>
+
+          <label>البريد الإلكتروني:</label>
+          <input type="email" id="profileEmail" placeholder="بريدك"><br>
+
+          <label>كلمة المرور:</label>
+          <input type="password" id="profilePassword" placeholder="********"><br>
+
+          <label>رمز السحب:</label>
+          <input type="password" id="profileWithdrawCode" placeholder="رمز سري للسحب"><br>
+
+          <button type="submit">💾 حفظ التغييرات</button>
+        </form>
+        <p id="profileMsg"></p>
+      </section>
+
+      <!-- معلومات الشركة -->
+      <section id="companySection" class="hidden">
+        <h2>معلومات الشركة</h2>
+        <div class="company-box">
+          <p>🎯 <strong>Luna Video Ad</strong> هي منصة استثمارية مبتكرة توفر لك فرصة ربح يومي من خلال مشاهدة الإعلانات والفيديوهات.</p>
+          <p>🏢 تأسست الشركة عام 2025 وتركز على استخدام التقنيات الحديثة في مجال التسويق الرقمي.</p>
+          <p>🔒 نضمن لك بيئة آمنة لإدارة أموالك باستخدام عملة <strong>USDT (TRC20)</strong> مع حماية كاملة للمعاملات.</p>
+          <p>📈 هدفنا هو بناء مجتمع استثماري قوي يحقق دخلًا مستدامًا للمستخدمين.</p>
+          <p>🌐 تواصل معنا: <a href="mailto:support@lunavideoad.com">support@lunavideoad.com</a></p>
+        </div>
+      </section>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Luna Video Ad</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<link rel="stylesheet" href="script.js">
+<link rel="stylesheet" href="style.css">

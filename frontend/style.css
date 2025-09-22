@@ -1,0 +1,136 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+  text-align: center;
+}
+
+header h1 {
+  color: #f5d76e;
+  margin-top: 20px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 5px;
+  border: 1px solid #f5d76e;
+  width: 200px;
+  text-align: center;
+}
+
+button {
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.dashboard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.card {
+  background: #111;
+  border: 1px solid #f5d76e;
+  padding: 15px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 150px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: #222;
+}
+
+.hidden {
+  display: none;
+}
+
+#depositSection, #withdrawSection, #tasksSection, #vipSection, #profileSection, #companySection {
+  margin: 20px auto;
+  background: #222;
+  border: 1px solid #f5d76e;
+  padding: 20px;
+  width: 320px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+#vipLevels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.vip-card {
+  background: #111;
+  border: 1px solid #f5d76e;
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+  text-align: center;
+}
+
+.vip-card h3 {
+  color: #f5d76e;
+}
+
+.vip-card button {
+  margin-top: 10px;
+  background: #f5d76e;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#tasksSection button, #depositSection button, #withdrawSection button, #profileForm button {
+  background: #f5d76e;
+}
+
+#profileSection label {
+  display: block;
+  margin-top: 10px;
+  color: #f5d76e;
+}
+
+#profileForm input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+#companySection {
+  margin: 20px auto;
+  background: #111;
+  border: 1px solid #f5d76e;
+  padding: 20px;
+  width: 600px;
+  border-radius: 10px;
+  text-align: right;
+  line-height: 1.8;
+}
+
+.company-box p {
+  margin: 10px 0;
+  color: #ddd;
+}
+
+.company-box strong {
+  color: #f5d76e;
+}
+
+.company-box a {
+  color: #f5d76e;
+  text-decoration: none;
+}
